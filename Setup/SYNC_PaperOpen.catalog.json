@@ -68,11 +68,7 @@
                                             },
                                             {
                                                 "action":  "delete",
-                                                "path":  "{pluginsDir}/SYNC_PaperOpen/THIRD_PARTY_NOTICES.md"
-                                            },
-                                            {
-                                                "action":  "delete",
-                                                "path":  "{pluginsDir}/SYNC_PaperOpen/ThirdParty/LICENSE.AviUtl2-SDK.txt"
+                                                "path":  "{pluginsDir}/SYNC_PaperOpen/COMPONENT_NOTICES.md"
                                             }
                                         ]
                       },

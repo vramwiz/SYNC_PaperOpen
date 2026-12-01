@@ -25,4 +25,4 @@
 
 ## ライセンス
 
-[GPL-3.0-only](LICENSE) で公開しています。[使用ライブラリのライセンス](THIRD_PARTY_NOTICES.md)
+[GPL-3.0-only](LICENSE) で公開しています。[使用ライブラリのライセンス](COMPONENT_NOTICES.md)
